@@ -1,0 +1,106 @@
+/* ===========================
+   ZERO TRACE – SECURITY SCAN
+   =========================== */
+
+.scanqr-container {
+  min-height: 100vh;
+  background: #f4f8ff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* CARD */
+.scanqr-card {
+  background: #ffffff;
+  width: 100%;
+  max-width: 420px;
+  padding: 32px;
+  border-radius: 6px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+  text-align: center;
+}
+
+/* TITLE */
+.scanqr-card h2 {
+  font-size: 26px;
+  font-weight: 800;
+  color: #0d47a1;
+  margin-bottom: 6px;
+}
+
+/* SUBTEXT */
+.scanqr-card p {
+  font-size: 14px;
+  color: #5f6f91;
+  margin-bottom: 16px;
+}
+
+/* CAMERA */
+.scanner-video {
+  width: 100%;
+  max-width: 320px;
+  border-radius: 6px;
+  border: 2px solid #cfe2ff;
+  background: #000;
+  margin-bottom: 14px;
+}
+
+/* ERROR */
+.error-text {
+  margin-top: 10px;
+  font-weight: 700;
+  color: #c62828;
+}
+
+/* STATUS BOX */
+.status-box {
+  margin-top: 18px;
+  padding: 16px 18px;
+  border-radius: 6px;
+  border: 2px solid;
+  text-align: left;
+  line-height: 1.5;
+}
+
+/* STATUS TITLE */
+.status-box h3 {
+  margin: 0 0 10px 0;
+  font-size: 18px;
+  font-weight: 800;
+}
+
+/* STATUS TEXT */
+.status-box p {
+  margin: 6px 0;
+  font-size: 14px;
+}
+
+.status-box b {
+  font-weight: 700;
+}
+
+/* VALID */
+.status-box.valid {
+  border-color: #2e7d32;
+  background: #e8f5e9;
+  color: #1b5e20;
+}
+
+/* INVALID */
+.status-box.invalid {
+  border-color: #c62828;
+  background: #fdecea;
+  color: #b71c1c;
+}
+
+/* MOBILE */
+@media (max-width: 480px) {
+  .scanqr-card {
+    padding: 24px 20px;
+  }
+
+  .scanqr-card h2 {
+    font-size: 22px;
+  }
+}

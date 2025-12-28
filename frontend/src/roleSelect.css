@@ -1,0 +1,113 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* PAGE BACKGROUND */
+.role-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;   /* 👈 controls vertical position */
+}
+
+
+/* CARD */
+.role-card {
+  background: #ffffff;
+  padding: 40px 36px;
+  border-radius: 16px;
+  width: 100%;
+  max-width: 360px;
+  box-shadow: 0 16px 40px rgba(13, 71, 161, 0.2);
+  text-align: center;
+  animation: fadeInUp 0.6s ease-out;
+}
+
+/* ENTRY ANIMATION */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* TITLE */
+.role-card h2 {
+  margin-bottom: 28px;
+  font-size: 26px;
+  color: #0d47a1;
+  letter-spacing: 0.5px;
+}
+
+/* BUTTONS */
+.role-card button {
+  width: 100%;
+  padding: 14px;
+  margin: 12px 0;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  color: #ffffff;
+  background: linear-gradient(135deg, #1565c0, #1e88e5);
+  box-shadow: 0 8px 18px rgba(21, 101, 192, 0.35);
+  transition: all 0.3s ease;
+}
+
+/* HOVER */
+.role-card button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 26px rgba(21, 101, 192, 0.45);
+}
+
+/* ACTIVE (TAP) */
+.role-card button:active {
+  transform: scale(0.97);
+}
+
+/* MOBILE */
+@media (max-width: 480px) {
+  .role-card {
+    padding: 30px 24px;
+  }
+
+  .role-card h2 {
+    font-size: 22px;
+  }
+}
+
+.hero {
+  text-align: center;
+  margin-top: 30px;
+  margin-bottom: 20px;
+}
+
+.hero h1 {
+  font-size: 32px;
+  font-weight: 800;
+  color: #111827;
+}
+
+.hero p {
+  margin-top: 8px;
+  font-size: 15px;
+  font-weight: 500;
+  color: #36589c;
+}
+
+
+
+.role-heading {
+  text-align: center;
+  font-size: 28px;
+  font-weight: 700;
+  margin-top: 25px;
+  color: #1142ad;
+}

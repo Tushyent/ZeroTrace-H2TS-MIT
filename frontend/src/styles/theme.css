@@ -1,0 +1,48 @@
+/* ============================= */
+/* ZERO TRACE – GLOBAL THEME     */
+/* ============================= */
+
+:root {
+  /* PRIMARY BLUES */
+  --blue-900: #0d47a1;
+  --blue-800: #1565c0;
+  --blue-700: #1976d2;
+  --blue-600: #1e88e5;
+  --blue-500: #2196f3;
+
+  /* LIGHT BACKGROUNDS */
+  --bg-main: linear-gradient(135deg, #e3f2fd, #f8fbff);
+  --bg-card: #ffffff;
+
+  /* TEXT */
+  --text-dark: #0d47a1;
+  --text-light: #ffffff;
+  --text-muted: #5472a3;
+
+  /* BORDERS */
+  --border-light: #bbdefb;
+
+  /* SHADOWS */
+  --shadow-sm: 0 4px 12px rgba(13, 71, 161, 0.15);
+  --shadow-md: 0 10px 26px rgba(13, 71, 161, 0.25);
+  --shadow-lg: 0 18px 40px rgba(13, 71, 161, 0.35);
+
+  /* EFFECTS */
+  --focus-ring: 0 0 0 3px rgba(25, 118, 210, 0.18);
+  --transition-fast: 0.2s ease;
+  --transition-smooth: 0.35s ease;
+}
+
+/* GLOBAL RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* BODY */
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: var(--bg-main);
+  color: var(--text-dark);
+}

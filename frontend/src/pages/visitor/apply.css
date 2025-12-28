@@ -1,0 +1,174 @@
+/* apply.css */
+
+/* Root container */
+.apply-container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #e3f2fd, #f8fbff);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px 20px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Heading */
+.apply-container h2 {
+  color: #0d47a1;
+  margin-bottom: 25px;
+  font-size: 28px;
+  letter-spacing: 0.5px;
+}
+
+/* Form card */
+.apply-form {
+  background: #ffffff;
+  width: 100%;
+  max-width: 500px;
+  padding: 30px;
+  border-radius: 14px;
+  box-shadow: 0 12px 30px rgba(13, 71, 161, 0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.apply-form:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 18px 40px rgba(13, 71, 161, 0.2);
+}
+
+/* Labels */
+.apply-form label {
+  display: block;
+  margin-bottom: 6px;
+  margin-top: 14px;
+  color: #0d47a1;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+/* Inputs & selects */
+.apply-form input,
+.apply-form select {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1.5px solid #bbdefb;
+  font-size: 14px;
+  outline: none;
+  transition: all 0.25s ease;
+  background: #fafdff;
+}
+
+/* Focus effect */
+.apply-form input:focus,
+.apply-form select:focus {
+  border-color: #1976d2;
+  box-shadow: 0 0 0 3px rgba(25, 118, 210, 0.15);
+  background: #ffffff;
+}
+
+/* Access area dropdown spacing */
+.apply-form select {
+  cursor: pointer;
+}
+
+/* Chips container */
+.chip-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+/* Individual chip */
+.chip {
+  display: inline-flex;
+  align-items: center;
+  background: linear-gradient(135deg, #1976d2, #2196f3);
+  color: #ffffff;
+  padding: 6px 10px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 500;
+  box-shadow: 0 4px 10px rgba(25, 118, 210, 0.3);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.chip:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 14px rgba(25, 118, 210, 0.4);
+}
+
+/* Remove button on chip */
+.chip-remove {
+  background: transparent;
+  border: none;
+  color: #e3f2fd;
+  margin-left: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.chip-remove:hover {
+  color: #ffebee;
+  transform: scale(1.2);
+}
+
+/* Submit button */
+.apply-form button[type="submit"] {
+  width: 100%;
+  margin-top: 24px;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  font-size: 16px;
+  font-weight: 600;
+  color: #ffffff;
+  background: linear-gradient(135deg, #1565c0, #1e88e5);
+  cursor: pointer;
+  box-shadow: 0 6px 16px rgba(21, 101, 192, 0.35);
+  transition: all 0.3s ease;
+}
+
+/* Hover & active states */
+.apply-form button[type="submit"]:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 22px rgba(21, 101, 192, 0.45);
+}
+
+.apply-form button[type="submit"]:active {
+  transform: translateY(0);
+  box-shadow: 0 5px 12px rgba(21, 101, 192, 0.3);
+}
+
+/* Disabled button */
+.apply-form button:disabled {
+  background: #90caf9;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+/* Message text */
+.form-message {
+  margin-top: 18px;
+  font-size: 15px;
+  font-weight: 600;
+  color: #0d47a1;
+  text-align: center;
+}
+
+/* Success & error emoji spacing looks clean */
+.form-message::first-letter {
+  margin-right: 4px;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 600px) {
+  .apply-form {
+    padding: 22px;
+  }
+
+  .apply-container h2 {
+    font-size: 24px;
+  }
+}
